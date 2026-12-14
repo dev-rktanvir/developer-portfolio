@@ -5,3 +5,55 @@
     font-family: "Open Sans", sans-serif;
     font-optical-sizing: auto;
 }
+
+/* color variables */
+
+:root {
+    --clr-bg: #FFF8F3;
+    --clr-primary: #FD6E0A;
+    --clr-secondary: #181818;
+    --clr-heading: #474747;
+    --clr-white: #ffffff;
+}
+
+/* Global styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+li {
+    list-style: none;
+}
+
+.btn {
+    background-color: var(--clr-primary);
+    border-radius: 5px;
+    border: none;
+    padding: 18px 36px;
+    color: var(--clr-white);
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+
+/* Flex property */
+
+.flex {
+    display: flex;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.align-center {
+    align-items: center;
+}

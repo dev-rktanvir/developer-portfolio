@@ -2,6 +2,9 @@
 
 .header {
     padding-top: 50px;
+    background: url("../images/developer.png"), url("../images/header_bg.png");
+    background-repeat: no-repeat, no-repeat;
+    background-position: center left 23px, bottom right;
     background-color: var(--clr-bg);
 }
 
@@ -21,10 +24,45 @@
 .logo span {
     color: var(--clr-primary);
 }
-.navitems{
+
+.navitems {
     gap: 50px;
 }
-.navitems a{
+
+.navitems a {
     font-size: 20px;
     color: var(--clr-heading);
+}
+
+/* style for Hero section */
+.hero {
+    max-width: 1332px;
+    margin: 45px 38px 0 230px;
+}
+
+.hero-content {
+    max-width: 585px;
+}
+
+.hero-content span {
+    font-size: 45px;
+    font-weight: 600;
+    color: var(--clr-heading);
+}
+
+.hero-content h1 {
+    font-size: 85px;
+    font-weight: 700;
+    color: var(--clr-secondary);
+    margin-top: 5px;
+}
+
+.hero-content p {
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.hero-banner img {
+    vertical-align: middle;
+    max-width: 584px;
 }

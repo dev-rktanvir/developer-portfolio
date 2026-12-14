@@ -66,3 +66,33 @@
     vertical-align: middle;
     max-width: 584px;
 }
+
+/* style for about section */
+
+.about {
+    padding-top: 130px;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.about-container {
+    background-color: var(--clr-bg);
+    border-radius: 10px;
+    padding: 131px 156px;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 827px;
+}
+
+.info-card p {
+    font-size: 20px;
+}
+
+.info-card h4 {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 30px;
+    color: var(--clr-heading);
+}

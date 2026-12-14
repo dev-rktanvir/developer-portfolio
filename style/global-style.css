@@ -18,10 +18,11 @@
 }
 
 /* Global styles */
-body{
+body {
     max-width: 1600px;
     margin: 0 auto;
 }
+
 * {
     margin: 0;
     padding: 0;
@@ -53,11 +54,21 @@ li {
     color: var(--clr-text);
 }
 
+.section-heading {
+    font-size: 35px;
+    font-weight: 700;
+    color: var(--clr-secondary);
+}
+
 
 /* Flex property */
 
 .flex {
     display: flex;
+}
+
+.flex-col {
+    flex-direction: column;
 }
 
 .justify-between {
@@ -66,4 +77,12 @@ li {
 
 .align-center {
     align-items: center;
+}
+
+.justify-around {
+    justify-content: space-around;
+}
+
+.gap-30 {
+    gap: 30px;
 }

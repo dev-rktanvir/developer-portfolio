@@ -15,6 +15,7 @@
     --clr-heading: #474747;
     --clr-text: #757575;
     --clr-white: #ffffff;
+    --clr-box-shadow: rgba(0, 0, 0, 0.06);
 }
 
 /* Global styles */
@@ -48,6 +49,17 @@ li {
     cursor: pointer;
 }
 
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.title-container {
+    max-width: 827px;
+    margin: 0 auto;
+    text-align: center;
+}
+
 .text {
     font-size: 18px;
     line-height: 30px;
@@ -58,6 +70,10 @@ li {
     font-size: 35px;
     font-weight: 700;
     color: var(--clr-secondary);
+}
+
+.section-top-padding {
+    padding-top: 130px;
 }
 
 

@@ -10,11 +10,6 @@
 
 /* style for Navbar */
 
-.navbar {
-    max-width: 1140px;
-    margin: 0 auto;
-}
-
 .logo a {
     font-size: 45px;
     font-weight: 900;
@@ -69,21 +64,10 @@
 
 /* style for about section */
 
-.about {
-    padding-top: 130px;
-    max-width: 1140px;
-    margin: 0 auto;
-}
-
 .about-container {
     background-color: var(--clr-bg);
     border-radius: 10px;
     padding: 131px 156px;
-    text-align: center;
-}
-
-.about-content {
-    max-width: 827px;
 }
 
 .info-card p {
@@ -95,4 +79,38 @@
     font-weight: 700;
     line-height: 30px;
     color: var(--clr-heading);
+}
+
+/* style for what i do section */
+
+.do-cards{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin-top: 50px;
+}
+
+.do-card{
+    background-color: var(--clr-white);
+    border-radius: 5px;
+    box-shadow: 0 6px 50px 0 var(--clr-box-shadow);
+    padding: 30px;
+    max-width: 267px;
+}
+.do-card img{
+    max-width: 44px;
+}
+.do-card div{
+    max-width: 201px;
+}
+.do-card h3{
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--clr-secondary);
+    margin-bottom: 20px;
+}
+.do-card p{
+    font-size: 16px;
+    line-height: 28px;
+    color: var(--clr-text);
 }

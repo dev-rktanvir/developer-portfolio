@@ -109,8 +109,37 @@
     color: var(--clr-secondary);
     margin-bottom: 20px;
 }
-.do-card p{
-    font-size: 16px;
-    line-height: 28px;
+
+
+/* style for resume section */
+
+.resume-content{
+    margin-top: 113px;
+    margin-bottom: 50px;
+}
+
+.content-title{
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--clr-heading);
+    margin-bottom: 30px;
+}
+
+.resume-card{
+    max-width: 511px;
+    margin-right: 47px;
+}
+
+.resume-card-heading{
+    font-size: 25px;
+    font-weight: 700;
+    color: var(--clr-heading);
+    margin-bottom: 10px;
+}
+
+.resume-card-sub-heading{
+    font-size: 20px;
+    font-weight: 600;
     color: var(--clr-text);
+    margin-bottom: 20px;
 }

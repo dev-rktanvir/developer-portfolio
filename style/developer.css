@@ -57,6 +57,12 @@
     margin-bottom: 30px;
 }
 
+.btn-2{
+    background-color: transparent;
+    color: var(--clr-primary);
+    border: 1px solid var(--clr-primary);
+}
+
 .hero-banner img {
     vertical-align: middle;
     max-width: 584px;
@@ -83,27 +89,30 @@
 
 /* style for what i do section */
 
-.do-cards{
+.do-cards {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 24px;
     margin-top: 50px;
 }
 
-.do-card{
+.do-card {
     background-color: var(--clr-white);
     border-radius: 5px;
     box-shadow: 0 6px 50px 0 var(--clr-box-shadow);
     padding: 30px;
     max-width: 267px;
 }
-.do-card img{
+
+.do-card img {
     max-width: 44px;
 }
-.do-card div{
+
+.do-card div {
     max-width: 201px;
 }
-.do-card h3{
+
+.do-card h3 {
     font-size: 20px;
     font-weight: 700;
     color: var(--clr-secondary);
@@ -113,31 +122,31 @@
 
 /* style for resume section */
 
-.resume-content{
+.resume-content {
     margin-top: 113px;
     margin-bottom: 50px;
 }
 
-.content-title{
+.content-title {
     font-size: 30px;
     font-weight: 700;
     color: var(--clr-heading);
     margin-bottom: 30px;
 }
 
-.resume-card{
+.resume-card {
     max-width: 511px;
     margin-right: 47px;
 }
 
-.resume-card-heading{
+.resume-card-heading {
     font-size: 25px;
     font-weight: 700;
     color: var(--clr-heading);
     margin-bottom: 10px;
 }
 
-.resume-card-sub-heading{
+.resume-card-sub-heading {
     font-size: 20px;
     font-weight: 600;
     color: var(--clr-text);
@@ -145,40 +154,51 @@
 }
 
 /* style for footer */
-footer{
+footer {
     background-color: var(--clr-bg);
     margin-top: 130px;
 }
-footer > div{
+
+footer>div {
     padding: 130px 0;
 }
-.footer-content{
+
+.footer-content {
     max-width: 562px;
 }
-.footer-content p{
+
+.footer-content p {
     margin-top: 20px;
     margin-bottom: 30px;
 }
-.footer-icons{
+
+.footer-icons {
     max-width: 120px;
 }
-.footer-icons img{
+
+.footer-icons img {
     max-width: 24px;
     cursor: pointer;
 }
-.footer-form{
+
+.footer-form {
     width: 100%;
     max-width: 461px;
 }
-.footer-form form{
+
+.footer-form form {
     margin-top: 28px;
 }
-.footer-form input[type="text"], input[type="email"], textarea{
+
+.footer-form input[type="text"],
+input[type="email"],
+textarea {
     background-color: var(--clr-white);
     padding: 18px 30px;
     border: none;
     border-radius: 5px;
 }
-.footer-form .btn{
+
+.footer-form .btn {
     align-self: flex-start;
 }

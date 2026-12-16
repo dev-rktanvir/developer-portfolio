@@ -143,3 +143,42 @@
     color: var(--clr-text);
     margin-bottom: 20px;
 }
+
+/* style for footer */
+footer{
+    background-color: var(--clr-bg);
+    margin-top: 130px;
+}
+footer > div{
+    padding: 130px 0;
+}
+.footer-content{
+    max-width: 562px;
+}
+.footer-content p{
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+.footer-icons{
+    max-width: 120px;
+}
+.footer-icons img{
+    max-width: 24px;
+    cursor: pointer;
+}
+.footer-form{
+    width: 100%;
+    max-width: 461px;
+}
+.footer-form form{
+    margin-top: 28px;
+}
+.footer-form input[type="text"], input[type="email"], textarea{
+    background-color: var(--clr-white);
+    padding: 18px 30px;
+    border: none;
+    border-radius: 5px;
+}
+.footer-form .btn{
+    align-self: flex-start;
+}
